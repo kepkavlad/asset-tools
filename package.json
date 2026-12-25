@@ -1,0 +1,16 @@
+{
+  "name": "com.kepkavlad.asset-tools",
+  "displayName": "Asset Tools",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Editor tools for asset maintenance: replace an asset file while keeping its GUID and import settings, and reserialize project assets after refactoring.",
+  "documentationUrl": "https://github.com/kepkavlad/asset-tools#readme",
+  "changelogUrl": "https://github.com/kepkavlad/asset-tools/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kepkavlad/asset-tools/blob/main/LICENSE",
+  "keywords": ["asset", "replace", "reserialize", "fbx"],
+  "license": "MIT",
+  "author": {
+    "name": "kepkavlad",
+    "url": "https://github.com/kepkavlad"
+  }
+}
